@@ -120,6 +120,16 @@ npm run preview
 
 ---
 
+## Deployment
+
+`vercel.json` is included with a catch-all rewrite to `/index.html` so React Router routes work on direct load and browser refresh. Copy `.env.example` for local overrides, and configure the environment variable below in your hosting provider (e.g., Vercel):
+
+| Variable | Description | Default |
+| :--- | :--- | :--- |
+| `VITE_API_URL` | Base URL of the deployed `civora-backend` API (no trailing slash). | `http://localhost:8080` |
+
+---
+
 ## Login & Seeded Demo Credentials
 
 **The Spring Boot backend (`civora-backend`) must be running at `http://localhost:8080`** for login, registration, and complaint operations to work.
