@@ -159,3 +159,4 @@ Admin and Officer demo accounts are seeded automatically on backend startup (`Da
 - **Voice Input (Web Speech API)**: The Submit Complaint page includes Tamil (`ta-IN`, default) and English (`en-IN`) speech-to-text dictation via `window.SpeechRecognition` / `webkitSpeechRecognition`. **Google Chrome or Microsoft Edge is recommended**, and an **active internet connection** is needed for browser speech recognition. If unsupported, blocked, or errored, the mic button is disabled and manual typing + AI auto-fill continue working normally.
 - **Optional AI Classification**: Complaint auto-fill calls `POST /api/ai/classify` and never blocks submission—if the AI endpoint returns an error (such as `503`), the form displays a fallback message and continues working manually.
 - **No Real Civic Integration**: Not connected to external municipal systems, maps, or notification gateways.
+https://github.com/dharudharanib-balu/civora-backend
